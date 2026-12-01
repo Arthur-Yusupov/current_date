@@ -5,4 +5,42 @@ body{
     justify-content: center;
     height: 100vh;
     flex-direction: column;
-}   
+    background-color: rgb(70, 91, 92);
+}
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    height: 300px;
+    width: 300px;   
+    gap: 5px;
+}
+.cell{
+    border: 1px solid black;
+    box-shadow: 0 0 5px black;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(214, 221, 109);
+    font-size: 30px;
+}
+.tools{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.button{
+    margin-top: 20px;
+    background-color: transparent;
+    padding: 1em;
+    border-radius: 5px;
+    border: 1px solid black;
+    box-shadow: 0 0 5px black;
+    transition: 200ms;
+}
+.button:active{
+    background: rgb(95, 75, 10);
+    transform: scale(2);
+}
